@@ -1,6 +1,20 @@
-# Form & Field Product Catalog
+# ShopNest — Product Catalog UI
 
-A responsive React and Tailwind UI for browsing the product catalog, searching products, creating an account, signing in, and managing products.
+A responsive React 19, TypeScript, and Tailwind CSS storefront UI for browsing the ShopNest product catalog, searching/filtering products, creating an account, signing in, and managing products.
+
+## ShopNest Microservices Suite
+
+| Service | Role | Repository |
+| --- | --- | --- |
+| **Product Catalog UI** *(this repo)* | React 19 + TypeScript + Vite storefront | [product-catalog-ui](https://github.com/bobyyadav12081993/product-catalog-ui) |
+| **Product Catalog API** | Spring Boot 4 + MySQL + Flyway + Resilience4j + Groq AI | [product-catalog](https://github.com/bobyyadav12081993/product-catalog) |
+| **User Auth Service** | Spring Boot 4 + JJWT authentication & RBAC | [user-auth-service](https://github.com/bobyyadav12081993/user-auth-service) |
+| **Catalog MCP Server** | Java 17 stdio MCP server for AI clients | [catalog-mcp](https://github.com/bobyyadav12081993/catalog-mcp) |
+
+### Roadmap (In Progress)
+- Redis caching layer for catalog reads
+- Kafka event streaming for catalog/order updates
+- Consul service discovery & Docker Compose orchestration
 
 ## Project structure
 
